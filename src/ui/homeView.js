@@ -8,6 +8,7 @@ import {
 import { GAMES, getGameById, getGameCategories } from '../games/registry.js';
 import { icons } from './icons.js';
 import { soundEngine } from '../audio/soundEngine.js';
+import { createArrowPreview, createQueensPreview, createTangoPreview, createZipPreview } from './puzzlePreviews.js';
 
 export function mountHomeView(container, navigate) {
   const { stats } = getStore();
@@ -352,6 +353,10 @@ function createPreviewRenderer(game) {
   if (game.previewType === 'tennis') {
     return createTennisPreview();
   }
+  if (game.previewType === 'queens') return createQueensPreview();
+  if (game.previewType === 'tango') return createTangoPreview();
+  if (game.previewType === 'zip') return createZipPreview();
+  if (game.previewType === 'arrow-escape') return createArrowPreview();
   return createGenericArcadePreview(game.accentColor || '#00f5ff');
 }
 

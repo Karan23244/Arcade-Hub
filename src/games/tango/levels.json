@@ -1,0 +1,3613 @@
+[
+  {
+    "id": 1,
+    "size": 4,
+    "givens": [
+      [
+        null,
+        null,
+        "moon",
+        "moon"
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "sun",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 1,
+          "c": 0
+        },
+        "b": {
+          "r": 2,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 3
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 1
+        },
+        "b": {
+          "r": 1,
+          "c": 2
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ]
+    ],
+    "difficulty": "Easy"
+  },
+  {
+    "id": 2,
+    "size": 4,
+    "givens": [
+      [
+        "sun",
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "moon",
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 0,
+          "c": 2
+        },
+        "b": {
+          "r": 0,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 2
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 0
+        },
+        "b": {
+          "r": 2,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 1
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "size": 4,
+    "givens": [
+      [
+        null,
+        null,
+        "moon",
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 0,
+          "c": 1
+        },
+        "b": {
+          "r": 1,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 0
+        },
+        "b": {
+          "r": 1,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 2
+        },
+        "b": {
+          "r": 3,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 0
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ]
+    ],
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "moon",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "sun",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "sun",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        "moon"
+      ],
+      [
+        null,
+        null,
+        "sun",
+        null,
+        "sun",
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 1,
+          "c": 2
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 0
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 1
+        },
+        "b": {
+          "r": 1,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 1
+        },
+        "b": {
+          "r": 5,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 4
+        },
+        "b": {
+          "r": 3,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 1
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 0
+        },
+        "b": {
+          "r": 5,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 4
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ]
+    ],
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 0,
+          "c": 2
+        },
+        "b": {
+          "r": 1,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 2
+        },
+        "b": {
+          "r": 5,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 2
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 0
+        },
+        "b": {
+          "r": 3,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 0
+        },
+        "b": {
+          "r": 4,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 3
+        },
+        "b": {
+          "r": 2,
+          "c": 4
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ]
+    ],
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null
+      ],
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 3,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 0
+        },
+        "b": {
+          "r": 4,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 0
+        },
+        "b": {
+          "r": 2,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 0
+        },
+        "b": {
+          "r": 1,
+          "c": 0
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 4
+        },
+        "b": {
+          "r": 1,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 0
+        },
+        "b": {
+          "r": 5,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 5
+        },
+        "b": {
+          "r": 5,
+          "c": 5
+        },
+        "type": "eq"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ]
+    ],
+    "difficulty": "Easy"
+  },
+  {
+    "id": 7,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "sun",
+        null,
+        null,
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "moon",
+        null,
+        null,
+        null,
+        "moon",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 5,
+          "c": 0
+        },
+        "b": {
+          "r": 5,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 1
+        },
+        "b": {
+          "r": 1,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 1
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 0
+        },
+        "b": {
+          "r": 2,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 4
+        },
+        "b": {
+          "r": 1,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 1
+        },
+        "b": {
+          "r": 5,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 3
+        },
+        "b": {
+          "r": 3,
+          "c": 4
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Medium"
+  },
+  {
+    "id": 8,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null
+      ],
+      [
+        null,
+        "moon",
+        null,
+        "sun",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 4,
+          "c": 5
+        },
+        "b": {
+          "r": 5,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 0
+        },
+        "b": {
+          "r": 1,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 1
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 2
+        },
+        "b": {
+          "r": 5,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 0
+        },
+        "b": {
+          "r": 4,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 2
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 4
+        },
+        "b": {
+          "r": 1,
+          "c": 4
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 1
+        },
+        "b": {
+          "r": 4,
+          "c": 1
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Medium"
+  },
+  {
+    "id": 9,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "moon",
+        "moon",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 1,
+          "c": 4
+        },
+        "b": {
+          "r": 1,
+          "c": 5
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 4
+        },
+        "b": {
+          "r": 5,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 0
+        },
+        "b": {
+          "r": 5,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 0
+        },
+        "b": {
+          "r": 2,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 2
+        },
+        "b": {
+          "r": 3,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 1
+        },
+        "b": {
+          "r": 1,
+          "c": 1
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Medium"
+  },
+  {
+    "id": 10,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null
+      ],
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        "sun",
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 0,
+          "c": 2
+        },
+        "b": {
+          "r": 0,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 4
+        },
+        "b": {
+          "r": 2,
+          "c": 5
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 2
+        },
+        "b": {
+          "r": 3,
+          "c": 3
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 3,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 3
+        },
+        "b": {
+          "r": 0,
+          "c": 4
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ]
+    ],
+    "difficulty": "Medium"
+  },
+  {
+    "id": 11,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        "moon"
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 1,
+          "c": 0
+        },
+        "b": {
+          "r": 1,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 5,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 5
+        },
+        "b": {
+          "r": 4,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 2
+        },
+        "b": {
+          "r": 5,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 0
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 4
+        },
+        "b": {
+          "r": 0,
+          "c": 5
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ]
+    ],
+    "difficulty": "Medium"
+  },
+  {
+    "id": 12,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "moon",
+        "sun",
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        "sun",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun"
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 3,
+          "c": 5
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 1
+        },
+        "b": {
+          "r": 4,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 3
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 4
+        },
+        "b": {
+          "r": 5,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 5
+        },
+        "b": {
+          "r": 3,
+          "c": 5
+        },
+        "type": "eq"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Hard"
+  },
+  {
+    "id": 13,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "moon",
+        null,
+        "sun",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun"
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 0,
+          "c": 2
+        },
+        "b": {
+          "r": 0,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 1
+        },
+        "b": {
+          "r": 3,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 2
+        },
+        "b": {
+          "r": 5,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 1
+        },
+        "b": {
+          "r": 1,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 1
+        },
+        "b": {
+          "r": 0,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 0
+        },
+        "b": {
+          "r": 0,
+          "c": 1
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Hard"
+  },
+  {
+    "id": 14,
+    "size": 6,
+    "givens": [
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "moon"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null
+      ],
+      [
+        null,
+        null,
+        "sun",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "moon",
+        "moon",
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 3,
+          "c": 0
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 2
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 3,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 2
+        },
+        "b": {
+          "r": 3,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 1
+        },
+        "b": {
+          "r": 4,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 4
+        },
+        "b": {
+          "r": 2,
+          "c": 4
+        },
+        "type": "eq"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Hard"
+  },
+  {
+    "id": 15,
+    "size": 8,
+    "givens": [
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null,
+        "moon"
+      ],
+      [
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        "moon"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        "moon",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 4,
+          "c": 2
+        },
+        "b": {
+          "r": 5,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 6,
+          "c": 2
+        },
+        "b": {
+          "r": 7,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 6
+        },
+        "b": {
+          "r": 6,
+          "c": 6
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 0
+        },
+        "b": {
+          "r": 0,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 5
+        },
+        "b": {
+          "r": 4,
+          "c": 6
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 6,
+          "c": 4
+        },
+        "b": {
+          "r": 7,
+          "c": 4
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 6
+        },
+        "b": {
+          "r": 5,
+          "c": 6
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 7,
+          "c": 6
+        },
+        "b": {
+          "r": 7,
+          "c": 7
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 1
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 1
+        },
+        "b": {
+          "r": 2,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 6
+        },
+        "b": {
+          "r": 0,
+          "c": 7
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 4
+        },
+        "b": {
+          "r": 1,
+          "c": 5
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 7
+        },
+        "b": {
+          "r": 5,
+          "c": 7
+        },
+        "type": "eq"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ]
+    ],
+    "difficulty": "Medium"
+  },
+  {
+    "id": 16,
+    "size": 8,
+    "givens": [
+      [
+        "sun",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null
+      ],
+      [
+        "moon",
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null,
+        "moon"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun",
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        "sun",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 5,
+          "c": 3
+        },
+        "b": {
+          "r": 5,
+          "c": 4
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 2
+        },
+        "b": {
+          "r": 5,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 1
+        },
+        "b": {
+          "r": 5,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 2
+        },
+        "b": {
+          "r": 4,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 2
+        },
+        "b": {
+          "r": 1,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 6,
+          "c": 6
+        },
+        "b": {
+          "r": 6,
+          "c": 7
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 7
+        },
+        "b": {
+          "r": 5,
+          "c": 7
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 5
+        },
+        "b": {
+          "r": 5,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 3
+        },
+        "b": {
+          "r": 0,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 7,
+          "c": 2
+        },
+        "b": {
+          "r": 7,
+          "c": 3
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Hard"
+  },
+  {
+    "id": 17,
+    "size": 8,
+    "givens": [
+      [
+        null,
+        "moon",
+        "moon",
+        null,
+        "moon",
+        null,
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "moon"
+      ],
+      [
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 1,
+          "c": 3
+        },
+        "b": {
+          "r": 2,
+          "c": 3
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 7,
+          "c": 4
+        },
+        "b": {
+          "r": 7,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 0
+        },
+        "b": {
+          "r": 2,
+          "c": 0
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 6,
+          "c": 1
+        },
+        "b": {
+          "r": 6,
+          "c": 2
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 5
+        },
+        "b": {
+          "r": 4,
+          "c": 6
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 0,
+          "c": 3
+        },
+        "b": {
+          "r": 1,
+          "c": 3
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 4
+        },
+        "b": {
+          "r": 5,
+          "c": 5
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 2
+        },
+        "b": {
+          "r": 2,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 6,
+          "c": 0
+        },
+        "b": {
+          "r": 7,
+          "c": 0
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 4
+        },
+        "b": {
+          "r": 3,
+          "c": 5
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 6
+        },
+        "b": {
+          "r": 4,
+          "c": 6
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 6
+        },
+        "b": {
+          "r": 5,
+          "c": 6
+        },
+        "type": "diff"
+      }
+    ],
+    "solution": [
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun"
+      ]
+    ],
+    "difficulty": "Hard"
+  },
+  {
+    "id": 18,
+    "size": 8,
+    "givens": [
+      [
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        "sun",
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null
+      ],
+      [
+        "sun",
+        null,
+        "sun",
+        null,
+        "sun",
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "sun"
+      ],
+      [
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        "moon",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        "moon",
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      [
+        null,
+        null,
+        null,
+        "moon",
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "edges": [
+      {
+        "a": {
+          "r": 6,
+          "c": 1
+        },
+        "b": {
+          "r": 6,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 6,
+          "c": 0
+        },
+        "b": {
+          "r": 6,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 0
+        },
+        "b": {
+          "r": 4,
+          "c": 1
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 7,
+          "c": 1
+        },
+        "b": {
+          "r": 7,
+          "c": 2
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 3
+        },
+        "b": {
+          "r": 3,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 3,
+          "c": 6
+        },
+        "b": {
+          "r": 4,
+          "c": 6
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 4
+        },
+        "b": {
+          "r": 5,
+          "c": 5
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 2,
+          "c": 1
+        },
+        "b": {
+          "r": 3,
+          "c": 1
+        },
+        "type": "eq"
+      },
+      {
+        "a": {
+          "r": 4,
+          "c": 3
+        },
+        "b": {
+          "r": 4,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 1,
+          "c": 4
+        },
+        "b": {
+          "r": 2,
+          "c": 4
+        },
+        "type": "diff"
+      },
+      {
+        "a": {
+          "r": 5,
+          "c": 0
+        },
+        "b": {
+          "r": 5,
+          "c": 1
+        },
+        "type": "eq"
+      }
+    ],
+    "solution": [
+      [
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun"
+      ],
+      [
+        "moon",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "sun"
+      ],
+      [
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon"
+      ],
+      [
+        "sun",
+        "moon",
+        "sun",
+        "sun",
+        "moon",
+        "moon",
+        "sun",
+        "moon"
+      ],
+      [
+        "moon",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "moon",
+        "sun",
+        "sun"
+      ]
+    ],
+    "difficulty": "Hard"
+  }
+]

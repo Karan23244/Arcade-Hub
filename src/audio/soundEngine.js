@@ -105,6 +105,46 @@ class SoundEngine {
     this.vibrate([50, 40, 80]);
   }
 
+  // --- Puzzle games (Arrow Escape, Queens, Tango, Zip) ---
+  playPuzzle(name) {
+    const t = (o) => this.playTone(o);
+    switch (name) {
+      case 'escape':
+        t({ freq: 380, endFreq: 900, duration: 0.2, type: 'sine', gain: 0.16 });
+        break;
+      case 'blocked':
+        t({ freq: 170, endFreq: 100, duration: 0.2, type: 'triangle', gain: 0.2 });
+        this.vibrate(40);
+        break;
+      case 'place':
+        t({ freq: 587.33, endFreq: 784, duration: 0.13, type: 'triangle', gain: 0.14 });
+        break;
+      case 'step':
+        t({ freq: 520, endFreq: 620, duration: 0.07, type: 'sine', gain: 0.1 });
+        break;
+      case 'undo':
+        t({ freq: 620, endFreq: 380, duration: 0.15, type: 'sine', gain: 0.14 });
+        break;
+      case 'hint':
+        t({ freq: 784, duration: 0.22, type: 'sine', gain: 0.13 });
+        t({ freq: 1175, duration: 0.26, type: 'sine', gain: 0.1, delay: 0.12 });
+        break;
+      case 'win':
+        [523.25, 659.25, 783.99, 1046.5].forEach((f, i) =>
+          t({ freq: f, duration: 0.3, type: 'triangle', gain: 0.15, delay: 0.15 + i * 0.11 })
+        );
+        this.vibrate([30, 30, 60]);
+        break;
+      case 'lose':
+        [392, 329.63, 261.63].forEach((f, i) =>
+          t({ freq: f, duration: 0.34, type: 'triangle', gain: 0.15, delay: 0.1 + i * 0.16 })
+        );
+        break;
+      default:
+        break;
+    }
+  }
+
   // --- Snake 3D Futuristic Synth Sounds ---
   play3DStart() {
     const chord = [261.63, 329.63, 392.0, 523.25, 659.25];
