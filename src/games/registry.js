@@ -2,6 +2,16 @@ import { CLASSIC_DIFFICULTIES, SNAKE_3D_MODES, getFavoriteSkin } from '../state/
 import { mountClassicSnake } from './classicSnake.js';
 import { mountSnake3D } from './snake3d.js';
 import { mountTennisGame, TENNIS_MODES } from './tennisGame.js';
+import { mountArrowEscape } from './arrow/arrowGame.js';
+import { mountQueens } from './queens/queensGame.js';
+import { mountTango } from './tango/tangoGame.js';
+import { mountZip } from './zip/zipGame.js';
+
+const PUZZLE_DIFFICULTY_MODES = [
+  { id: 'easy', label: 'Easy' },
+  { id: 'medium', label: 'Medium' },
+  { id: 'hard', label: 'Hard' }
+];
 
 /**
  * Central Game Registry
@@ -72,6 +82,70 @@ export const GAMES = [
       id: m.id,
       label: m.label
     }))
+  },
+  {
+    id: 'queens',
+    title: 'Queens',
+    category: 'Puzzle',
+    tags: ['Puzzle', 'Logic'],
+    badge: 'Logic Puzzle',
+    description:
+      'Place one crown in every row, column, and colour region — without any two queens touching.',
+    highlights: ['18 Puzzles', '5×5 to 8×8', 'Auto-X & Hints'],
+    accent: 'violet',
+    accentColor: '#a855f7',
+    icon: 'queens',
+    previewType: 'queens',
+    mount: mountQueens,
+    subModes: PUZZLE_DIFFICULTY_MODES
+  },
+  {
+    id: 'tango',
+    title: 'Tango',
+    category: 'Puzzle',
+    tags: ['Puzzle', 'Logic'],
+    badge: 'Logic Puzzle',
+    description:
+      'Balance Suns and Moons across the grid, avoid three in a row, and obey every = and × clue.',
+    highlights: ['18 Puzzles', '4×4 to 8×8', '= and × Clues'],
+    accent: 'gold',
+    accentColor: '#fbbf24',
+    icon: 'tango',
+    previewType: 'tango',
+    mount: mountTango,
+    subModes: PUZZLE_DIFFICULTY_MODES
+  },
+  {
+    id: 'zip',
+    title: 'Zip',
+    category: 'Puzzle',
+    tags: ['Puzzle', 'Logic'],
+    badge: 'Path Puzzle',
+    description:
+      'Draw one unbroken path from 1 to the last number through every checkpoint and every cell.',
+    highlights: ['18 Puzzles', 'Walls & Checkpoints', 'Drag to Draw'],
+    accent: 'rose',
+    accentColor: '#f43f5e',
+    icon: 'zip',
+    previewType: 'zip',
+    mount: mountZip,
+    subModes: PUZZLE_DIFFICULTY_MODES
+  },
+  {
+    id: 'arrow',
+    title: 'Arrow Escape',
+    category: 'Puzzle',
+    tags: ['Puzzle', 'Arcade'],
+    badge: 'Tap Puzzle',
+    description:
+      'Tap arrows with a clear path to the edge and slide them out in the right order to clear the board.',
+    highlights: ['50 Levels', '3 Lives', 'Undo & Hint'],
+    accent: 'emerald',
+    accentColor: '#10b981',
+    icon: 'arrowEscape',
+    previewType: 'arrow-escape',
+    mount: mountArrowEscape,
+    subModes: [{ id: 'standard', label: 'Standard' }]
   }
 ];
 

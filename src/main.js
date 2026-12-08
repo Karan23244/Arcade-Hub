@@ -1,4 +1,5 @@
 import './styles/main.css';
+import './styles/puzzles.css';
 import { getStore, updateSettings } from './state/storage.js';
 import { soundEngine } from './audio/soundEngine.js';
 import { icons } from './ui/icons.js';
